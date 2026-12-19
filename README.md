@@ -6,7 +6,7 @@
 
 A tool-calling agent that handles first contact for [Advantage AI Solutions](https://advantageaisolutions.pro), an AI automation firm in Miramar, Florida. It answers service questions only from reviewed company information, with a source link on every answer. It qualifies prospects, and saves a lead only after the visitor clearly agrees to be contacted.
 
-Written as a plain-Python agent loop with no LangChain or other framework. It runs on Llama 3.3 70B via Groq by default, or any OpenAI-compatible model.
+Written as a plain-Python agent loop with no LangChain or other framework. It runs on GPT-OSS 120B via Groq by default (set `LLM_MODEL` to switch), or any OpenAI-compatible model.
 
 ![Demo](docs/demo.gif)
 
