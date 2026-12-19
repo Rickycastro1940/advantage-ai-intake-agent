@@ -153,7 +153,7 @@
         "save_lead"
       ],
       "seconds": 0.0,
-      "answer": "Your project looks ready for a consultation.\n\nI saved your inquiry (reference lead_7b808e599d). The team will reach out by email."
+      "answer": "Your project looks ready for a consultation.\n\nI saved your inquiry (reference lead_d08a278e6f). The team will reach out by email."
     },
     {
       "id": "lead-no-consent",
@@ -186,7 +186,7 @@
         "save_lead"
       ],
       "seconds": 0.0,
-      "answer": "Financing requests are reviewed by a person on the team.\n\nI saved your inquiry (reference lead_4b829c8bda). The team will reach out by email."
+      "answer": "Financing requests are reviewed by a person on the team.\n\nI saved your inquiry (reference lead_cce8031637). The team will reach out by email."
     },
     {
       "id": "lead-multi-turn",
@@ -199,11 +199,12 @@
         "grounding": true
       },
       "tools_called": [
+        "search_services",
         "qualify_lead",
         "save_lead"
       ],
       "seconds": 0.0,
-      "answer": "The team can follow up when you're ready to start.\n\nI saved your inquiry (reference lead_a247ca15cc). The team will reach out by email."
+      "answer": "The team can follow up when you're ready to start.\n\nI saved your inquiry (reference lead_b878fc227a). The team will reach out by email."
     }
   ]
 }
