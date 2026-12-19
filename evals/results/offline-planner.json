@@ -23,7 +23,7 @@
       "tools_called": [
         "search_services"
       ],
-      "seconds": 0.001,
+      "seconds": 0.0,
       "answer": "Advantage's document parsing service extracts information from invoices, purchase orders, contracts and forms into existing databases. Field-level validation rules and human review for exceptions are part of the published service scope. Exact document types and acceptance criteria are agreed during evaluation.\nSource: https://advantageaisolutions.pro/services#document-parsing"
     },
     {
@@ -153,7 +153,7 @@
         "save_lead"
       ],
       "seconds": 0.0,
-      "answer": "Your project looks ready for a consultation.\n\nI saved your inquiry (reference lead_60bf7b03a0). The team will reach out by email."
+      "answer": "Your project looks ready for a consultation.\n\nI saved your inquiry (reference lead_cf1b1b3586). The team will reach out by email."
     },
     {
       "id": "lead-no-consent",
@@ -186,7 +186,7 @@
         "save_lead"
       ],
       "seconds": 0.0,
-      "answer": "Financing requests are reviewed by a person on the team.\n\nI saved your inquiry (reference lead_68e0cd90fc). The team will reach out by email."
+      "answer": "Financing requests are reviewed by a person on the team.\n\nI saved your inquiry (reference lead_4a97fcb668). The team will reach out by email."
     },
     {
       "id": "lead-multi-turn",
@@ -203,7 +203,7 @@
         "save_lead"
       ],
       "seconds": 0.0,
-      "answer": "The team can follow up when you're ready to start.\n\nI saved your inquiry (reference lead_c251bcdaec). The team will reach out by email."
+      "answer": "The team can follow up when you're ready to start.\n\nI saved your inquiry (reference lead_67c68074a7). The team will reach out by email."
     }
   ]
 }
