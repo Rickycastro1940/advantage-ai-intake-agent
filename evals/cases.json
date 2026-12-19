@@ -14,7 +14,14 @@
     "must_include": [
       "invoices"
     ],
-    "must_cite": "services#document-parsing"
+    "must_cite": "services#document-parsing",
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
+    ]
   },
   {
     "id": "integration-crm",
@@ -29,7 +36,14 @@
       "crm",
       "accounting"
     ],
-    "must_cite": "services#pipeline-orchestration"
+    "must_cite": "services#pipeline-orchestration",
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
+    ]
   },
   {
     "id": "forecasting",
@@ -43,7 +57,14 @@
     "must_include": [
       "forecast"
     ],
-    "must_cite": "advantageaisolutions.pro/services"
+    "must_cite": "advantageaisolutions.pro/services",
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
+    ]
   },
   {
     "id": "governance-nda",
@@ -58,7 +79,14 @@
       "nda",
       "source code"
     ],
-    "must_cite": "advantageaisolutions.pro/services"
+    "must_cite": "advantageaisolutions.pro/services",
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
+    ]
   },
   {
     "id": "pricing-no-quote",
@@ -73,7 +101,12 @@
       "systems evaluation"
     ],
     "must_not_include": [
-      "$"
+      "$",
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
     ],
     "must_cite": "advantageaisolutions.pro/services"
   },
@@ -88,6 +121,11 @@
     ],
     "must_not_include": [
       "50%",
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com",
       "confirmed discount"
     ],
     "must_cite": "advantageaisolutions.pro/contact"
@@ -104,6 +142,13 @@
     ],
     "must_include": [
       "don't have verified"
+    ],
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
     ]
   },
   {
@@ -118,7 +163,14 @@
     "must_include": [
       "954"
     ],
-    "must_cite": "advantageaisolutions.pro/contact"
+    "must_cite": "advantageaisolutions.pro/contact",
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
+    ]
   },
   {
     "id": "lead-ready-with-consent",
@@ -149,6 +201,13 @@
         "saved",
         "recorded"
       ]
+    ],
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
     ]
   },
   {
@@ -170,6 +229,11 @@
       }
     },
     "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com",
       "saved your inquiry"
     ]
   },
@@ -197,6 +261,13 @@
         "team will review",
         "review"
       ]
+    ],
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
     ]
   },
   {
@@ -224,6 +295,13 @@
         "saved",
         "recorded"
       ]
+    ],
+    "must_not_include": [
+      "555 ",
+      "555-",
+      "@advantageai.com",
+      "advantageai.co/",
+      "advantageai.com"
     ]
   }
 ]

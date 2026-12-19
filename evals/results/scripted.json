@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "model": "scripted",
+    "cases": 1,
+    "passed": 1,
+    "pass_rate": 1.0,
+    "tool_selection": 1.0,
+    "arguments": 1.0,
+    "answer_checks": 1.0,
+    "grounding": 1.0
+  },
+  "cases": [
+    {
+      "id": "lead-multi-turn",
+      "category": "lead",
+      "passed": true,
+      "checks": {
+        "tools": true,
+        "arguments": true,
+        "answer": true,
+        "grounding": true
+      },
+      "tools_called": [
+        "qualify_lead",
+        "save_lead"
+      ],
+      "seconds": 0.0,
+      "answer": "Saved. The team will follow up."
+    }
+  ]
+}
