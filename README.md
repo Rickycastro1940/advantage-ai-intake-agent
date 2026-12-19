@@ -1,7 +1,7 @@
 # Advantage AI Intake Agent
 
 [![CI](https://github.com/Rickycastro1940/advantage-ai-intake-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Rickycastro1940/advantage-ai-intake-agent/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Tool calling](https://img.shields.io/badge/LLM-tool%20calling-8A2BE2)
 
 A tool-calling agent that handles first contact for [Advantage AI Solutions](https://advantageaisolutions.pro), an AI automation firm in Miramar, Florida. It answers service questions only from reviewed company information, with a source link on every answer. It qualifies prospects, and saves a lead only after the visitor clearly agrees to be contacted.

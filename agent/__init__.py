@@ -1,4 +1,6 @@
 """Advantage AI Solutions intake agent."""
+from __future__ import annotations
+
 from .core import Agent, RunResult, Step, Tool, ToolError
 from .tools import SYSTEM_PROMPT, TOOLS
 
