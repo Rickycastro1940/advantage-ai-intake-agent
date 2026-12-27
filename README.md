@@ -79,7 +79,7 @@ Offline baseline: **12/12** on all four checks. This proves the harness, tools a
 ## Tests
 
 ```bash
-python -m pytest -q     # 25 tests
+python -m pytest -q     # 27 tests
 ```
 
 The tests cover tool behavior, schema validation, the consent guard (it holds even when a scripted model tries to save without consent), unknown tools, the step budget, multi-turn history, live-client response parsing (with the network faked) and the eval harness.
