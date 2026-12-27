@@ -74,12 +74,21 @@ There are 12 scenarios in [`evals/cases.json`](evals/cases.json) covering knowle
 | Answer | required phrases appear and forbidden ones (like `$` or `50%`) don't |
 | Grounding | the answer cites the expected source URL |
 
+**Live results** (GPT-OSS 120B on Groq, December 27, 2026, same 12 cases):
+
+| Version | Passed | What happened |
+| --- | --- | --- |
+| Before the fix | 11/12 | The agent saved a lead but didn't tell the visitor |
+| After the fix | **12/12** | One prompt rule added: confirm when an inquiry is saved. Cases unchanged |
+
+Each score is one run of a small suite, and the prompt was improved using these same cases. Treat it as a regression check, not proof of how the agent handles every conversation.
+
 Offline baseline: **12/12** on all four checks. This proves the harness, tools and guardrails work end to end; it doesn't measure model quality. Run `--live` to score a real model; the JSON report keeps every answer for review.
 
 ## Tests
 
 ```bash
-python -m pytest -q     # 25 tests
+python -m pytest -q     # 27 tests
 ```
 
 The tests cover tool behavior, schema validation, the consent guard (it holds even when a scripted model tries to save without consent), unknown tools, the step budget, multi-turn history, live-client response parsing (with the network faked) and the eval harness.
